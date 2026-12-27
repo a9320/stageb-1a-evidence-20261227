@@ -1,0 +1,7 @@
+﻿ts=2026-12-27T21:53:19.1657931+08:00
+whoami=NT AUTHORITY\SYSTEM pid=28828
+culture=zh-CN ui=zh-CN
+count=661
+hash=327215a1b798a459f471cbcb2817404e6aaf5e86a46757ea96fbfb300c773778
+first5={00837B87-2F52-4EFE-89EE-DCAC26B1606E}|XlSmart_XLSmartIsland|Inbound|Allow ;; {00DEB110-2B67-4E68-9538-93FB513C4C6B}|Sogou Pinyin Service|Inbound|Allow ;; {01C0C1A0-B5DE-46CD-BC7D-0B83DD182DB9}|Sogou Pinyin Service|Inbound|Allow ;; {02C3AE43-3FFB-4CF8-BD47-2D623700310C}|Microsoft Copilot (mDNS-In)|Inbound|Allow ;; {037277C1-0C71-40BE-894C-8FEB412EBCE4}|XlSmart_SmallApp|Outbound|Allow
+dir_type=Microsoft.PowerShell.Cmdletization.GeneratedTypes.NetSecurity.Direction dir_value=Inbound

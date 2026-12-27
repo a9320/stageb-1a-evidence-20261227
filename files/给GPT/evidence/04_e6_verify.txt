@@ -1,0 +1,12 @@
+E-6 post-restart read-only verify: 2026-12-27T21:47:43.097137+08:00
+settings: EnableDockerAI=True EnableInference=False CustomWslDistroDir='F:\\Docker\\DockerDesktopWSL'
+inference_processes=NONE
+inference.log mtime=2026-12-27T21:47:21.685886 size=10348
+inference.log tail: [2026-12-27T12:38:37.962960900Z][inference] Running: llama.cpp latest-cpu (sha256:d29b95b2e3dd19dde850137abeb98b4919f7cbf5a03ce8f191fd07b2f6d4f8fa) ac4cdde | [2026-12-27T12:38:37.965148600Z][inference.model-manager] Listing available models | [2026-12-27T12:38:37.965148600Z][inference.model-manager] Listing available models | [2026-12-27T12:38:37.966217700Z][inference.model-manager] successfully listed models | [2026-12-27T12:38:37.966217700Z][inference.model-manager] successfully listed models | [2026-12-27T12:38:38.127244900Z][inference] installed llama-server | [2026-12-27T12:38:38.127244900Z][inference][W] Backend installation failed for: not implemented[2026-12-27T13:46:53.413133800Z][inference] Reconciling service state on settings change | -------------------------------------------------------------------------------->8 | [2026-12-27T13:47:08.475892800Z][inference.model-manager] Successfully initialized store | [2026-12-27T13:47:08.476977300Z][inference] 3 backends available | [2026-12-27T13:47:21.685345100Z][inference] Reconciling service state on initialization | [2026-12-27T13:47:21.685886000Z][inference] Reconciling service state on settings change
+docker-pull temp dirs: []
+installed_inference: files=25 bytes=115499015 newest_mtime=2026-12-27T20:38:37.963544
+docker_images=0
+docker_system_df={"Active":"0","Reclaimable":"0B","Size":"0B","TotalCount":"0","Type":"Images"}
+{"Active":"0","Reclaimable":"0B","Size":"0B","TotalCount":"0","Type":"Containers"}
+{"Active":"0","Reclaimable":"0B","Size":"0B","TotalCount":"0","Type":"Local Volumes"}
+{"Active":"0","Reclaimable":"0B","Size":"0B","TotalCount":"0","Type":"Build Cache"}

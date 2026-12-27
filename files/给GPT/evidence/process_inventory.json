@@ -1,0 +1,184 @@
+﻿[
+    {
+        "ProcessId":  3024,
+        "ParentProcessId":  27888,
+        "Name":  "wsl.exe",
+        "ExecutablePath":  "C:\\WINDOWS\\System32\\wsl.exe",
+        "CreationDate":  "\/Date(1798379244206)\/"
+    },
+    {
+        "ProcessId":  3640,
+        "ParentProcessId":  22860,
+        "Name":  "com.docker.backend.exe",
+        "ExecutablePath":  "C:\\Program Files\\Docker\\Docker\\resources\\com.docker.backend.exe",
+        "CreationDate":  "\/Date(1798379228081)\/"
+    },
+    {
+        "ProcessId":  3740,
+        "ParentProcessId":  6128,
+        "Name":  "wslhost.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wslhost.exe",
+        "CreationDate":  "\/Date(1798379247048)\/"
+    },
+    {
+        "ProcessId":  6128,
+        "ParentProcessId":  1680,
+        "Name":  "wslservice.exe",
+        "ExecutablePath":  null,
+        "CreationDate":  "\/Date(1798371585061)\/"
+    },
+    {
+        "ProcessId":  6716,
+        "ParentProcessId":  31700,
+        "Name":  "Docker Desktop.exe",
+        "ExecutablePath":  "C:\\Program Files\\Docker\\Docker\\frontend\\Docker Desktop.exe",
+        "CreationDate":  "\/Date(1798379239839)\/"
+    },
+    {
+        "ProcessId":  7996,
+        "ParentProcessId":  12156,
+        "Name":  "wsl.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wsl.exe",
+        "CreationDate":  "\/Date(1798379256628)\/"
+    },
+    {
+        "ProcessId":  9484,
+        "ParentProcessId":  29648,
+        "Name":  "wsl.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wsl.exe",
+        "CreationDate":  "\/Date(1798379245912)\/"
+    },
+    {
+        "ProcessId":  11688,
+        "ParentProcessId":  21520,
+        "Name":  "vmmemWSL",
+        "ExecutablePath":  null,
+        "CreationDate":  "\/Date(1798373104933)\/"
+    },
+    {
+        "ProcessId":  12156,
+        "ParentProcessId":  27888,
+        "Name":  "wsl.exe",
+        "ExecutablePath":  "C:\\WINDOWS\\System32\\wsl.exe",
+        "CreationDate":  "\/Date(1798379256608)\/"
+    },
+    {
+        "ProcessId":  13328,
+        "ParentProcessId":  6128,
+        "Name":  "wslhost.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wslhost.exe",
+        "CreationDate":  "\/Date(1798379246816)\/"
+    },
+    {
+        "ProcessId":  13848,
+        "ParentProcessId":  6128,
+        "Name":  "wslhost.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wslhost.exe",
+        "CreationDate":  "\/Date(1798379244648)\/"
+    },
+    {
+        "ProcessId":  16544,
+        "ParentProcessId":  3024,
+        "Name":  "wsl.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wsl.exe",
+        "CreationDate":  "\/Date(1798379244232)\/"
+    },
+    {
+        "ProcessId":  17216,
+        "ParentProcessId":  31700,
+        "Name":  "Docker Desktop.exe",
+        "ExecutablePath":  "C:\\Program Files\\Docker\\Docker\\frontend\\Docker Desktop.exe",
+        "CreationDate":  "\/Date(1798379239784)\/"
+    },
+    {
+        "ProcessId":  20272,
+        "ParentProcessId":  7996,
+        "Name":  "wslhost.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wslhost.exe",
+        "CreationDate":  "\/Date(1798379256680)\/"
+    },
+    {
+        "ProcessId":  22764,
+        "ParentProcessId":  27888,
+        "Name":  "com.docker.build.exe",
+        "ExecutablePath":  "C:\\Program Files\\Docker\\Docker\\resources\\com.docker.build.exe",
+        "CreationDate":  "\/Date(1798379238611)\/"
+    },
+    {
+        "ProcessId":  23268,
+        "ParentProcessId":  6128,
+        "Name":  "wslhost.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wslhost.exe",
+        "CreationDate":  "\/Date(1798379244597)\/"
+    },
+    {
+        "ProcessId":  26432,
+        "ParentProcessId":  27888,
+        "Name":  "wsl.exe",
+        "ExecutablePath":  "C:\\WINDOWS\\System32\\wsl.exe",
+        "CreationDate":  "\/Date(1798379244206)\/"
+    },
+    {
+        "ProcessId":  27236,
+        "ParentProcessId":  31700,
+        "Name":  "Docker Desktop.exe",
+        "ExecutablePath":  "C:\\Program Files\\Docker\\Docker\\frontend\\Docker Desktop.exe",
+        "CreationDate":  "\/Date(1798379240558)\/"
+    },
+    {
+        "ProcessId":  27888,
+        "ParentProcessId":  3640,
+        "Name":  "com.docker.backend.exe",
+        "ExecutablePath":  "C:\\Program Files\\Docker\\Docker\\resources\\com.docker.backend.exe",
+        "CreationDate":  "\/Date(1798379228264)\/"
+    },
+    {
+        "ProcessId":  28644,
+        "ParentProcessId":  6128,
+        "Name":  "wslrelay.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wslrelay.exe",
+        "CreationDate":  "\/Date(1798373110533)\/"
+    },
+    {
+        "ProcessId":  28716,
+        "ParentProcessId":  29240,
+        "Name":  "wslhost.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wslhost.exe",
+        "CreationDate":  "\/Date(1798379244675)\/"
+    },
+    {
+        "ProcessId":  28752,
+        "ParentProcessId":  16544,
+        "Name":  "wslhost.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wslhost.exe",
+        "CreationDate":  "\/Date(1798379244683)\/"
+    },
+    {
+        "ProcessId":  28984,
+        "ParentProcessId":  9484,
+        "Name":  "wslhost.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wslhost.exe",
+        "CreationDate":  "\/Date(1798379252399)\/"
+    },
+    {
+        "ProcessId":  29240,
+        "ParentProcessId":  26432,
+        "Name":  "wsl.exe",
+        "ExecutablePath":  "C:\\Program Files\\WSL\\wsl.exe",
+        "CreationDate":  "\/Date(1798379244232)\/"
+    },
+    {
+        "ProcessId":  29648,
+        "ParentProcessId":  27888,
+        "Name":  "wsl.exe",
+        "ExecutablePath":  "C:\\WINDOWS\\System32\\wsl.exe",
+        "CreationDate":  "\/Date(1798379245856)\/"
+    },
+    {
+        "ProcessId":  31700,
+        "ParentProcessId":  27888,
+        "Name":  "Docker Desktop.exe",
+        "ExecutablePath":  "C:\\Program Files\\Docker\\Docker\\frontend\\Docker Desktop.exe",
+        "CreationDate":  "\/Date(1798379238642)\/"
+    }
+]

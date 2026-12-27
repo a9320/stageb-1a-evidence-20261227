@@ -1,0 +1,17 @@
+=== cleanup selftest+dry-run 2026-12-27T21:48:02+08:00 ===
+selftest labels={'bench-pilot': 'step1', 'created-by': 'zcode', 'bench-pilot-run-id': 'r1'} run_id=r1 expect=True got=True
+selftest labels={'bench-pilot': 'step1', 'created-by': 'zcode', 'bench-pilot-run-id': 'r2'} run_id=r1 expect=False got=False
+selftest labels={'bench-pilot': 'step1', 'created-by': 'zcode'} run_id=r1 expect=False got=False
+selftest labels={'bench-pilot': 'step1', 'created-by': 'other', 'bench-pilot-run-id': 'r1'} run_id=r1 expect=False got=False
+selftest labels={'bench-pilot': 'step2', 'created-by': 'zcode', 'bench-pilot-run-id': 'r1'} run_id=r1 expect=False got=False
+selftest labels=None run_id=r1 expect=False got=False
+SELFTEST PASS
+
+{
+  "run_id": "stageb-1a-20261227",
+  "mode": "dry-run",
+  "matched": []
+}
+DRY_SUMMARY matched=0 owned_verified=0 apply=False
+
+docker images=0 containers=0 volumes=0

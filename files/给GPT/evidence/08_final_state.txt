@@ -1,0 +1,12 @@
+final state recheck: 2026-12-27T21:53:50.145411+08:00
+firewall: rules_count=661 rules_hash=6c7568966b044c752f5bf031e2679eaa09417602b2afee9f8a6343a743f0556e group_count=0 bench_tasks=[] bench_rules=[]
+profiles=[{"Name": "Domain", "Enabled": 1, "DefaultInboundAction": 0, "DefaultOutboundAction": 0}, {"Name": "Private", "Enabled": 0, "DefaultInboundAction": 0, "DefaultOutboundAction": 0}, {"Name": "Public", "Enabled": 0, "DefaultInboundAction": 0, "DefaultOutboundAction": 0}]
+images -q=0
+ps -aq=0
+volume ls -q=0
+system_df={"Active":"0","Reclaimable":"0B","Size":"0B","TotalCount":"0","Type":"Images"} | {"Active":"0","Reclaimable":"0B","Size":"0B","TotalCount":"0","Type":"Containers"} | {"Active":"0","Reclaimable":"0B","Size":"0B","TotalCount":"0","Type":"Local Volumes"} | {"Active":"0","Reclaimable":"0B","Size":"0B","TotalCount":"0","Type":"Build Cache"} | 
+drives_before={'C:\\': {'total': 219782574080, 'used': 151307231232, 'free': 68475342848}, 'E:\\': {'total': 251658235904, 'used': 121826205696, 'free': 129832030208}, 'F:\\': {'total': 298721472512, 'used': 169483862016, 'free': 129237610496}}
+drives_after={'C:\\': {'total': 219782574080, 'used': 151335788544, 'free': 68446785536}, 'E:\\': {'total': 251658235904, 'used': 121826226176, 'free': 129832009728}, 'F:\\': {'total': 298721472512, 'used': 169483862016, 'free': 129237610496}}
+F:/Docker/DockerDesktopWSL/disk/docker_data.vhdx size=17665359872 alloc=17665359872 alloc_delta=0 same_id=True
+F:/Docker/DockerDesktopWSL/main/ext4.vhdx size=125829120 alloc=125829120 alloc_delta=0 same_id=True
+evidence_dir files=30 bytes=1221096

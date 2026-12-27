@@ -1,0 +1,10 @@
+{
+  "AutoStart": false,
+  "CustomWslDistroDir": "F:\\Docker\\DockerDesktopWSL",
+  "DisplayedOnboarding": true,
+  "EnableDockerAI": true,
+  "LastContainerdSnapshotterEnable": 1787198518,
+  "LicenseTermsVersion": 2,
+  "SettingsVersion": 43,
+  "UseContainerdSnapshotter": true
+}

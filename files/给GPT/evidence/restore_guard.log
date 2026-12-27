@@ -1,0 +1,6 @@
+﻿2026-12-27T21:50:43.7731766+08:00 restore_guard_start as=NT AUTHORITY\SYSTEM pid=30560
+2026-12-27T21:50:49.4332506+08:00 before_group_count=1 before_total=662 before_hash=1efc12af698500ed75feaefc163463616da1dfc51e49bd7dc23cb60268107e3f
+2026-12-27T21:50:50.2830016+08:00 removed bench-pilot-1a-dummy-block
+2026-12-27T21:50:52.8178436+08:00 after_group_count=0 after_total=661 after_hash=327215a1b798a459f471cbcb2817404e6aaf5e86a46757ea96fbfb300c773778 hash_match=False profiles_equal=True result=FAIL
+2026-12-27T21:50:52.8874514+08:00 result_written=ev
+2026-12-27T21:50:55.4833757+08:00 task_unregistered=BenchPilot-1a-Guard-FaultTest-20261227

@@ -1,0 +1,40 @@
+=== 2026-12-27T21:46:53+08:00 run: docker desktop disable model-runner ===
+exit=0
+=== status ===
+Name                Value
+Status              running
+SessionID           7698819c-ec8e-414e-81ae-85d2826769d6
+=== settings after ===
+{
+  "AutoStart": false,
+  "CustomWslDistroDir": "F:\\Docker\\DockerDesktopWSL",
+  "DisplayedOnboarding": true,
+  "EnableDockerAI": true,
+  "EnableInference": false,
+  "LastContainerdSnapshotterEnable": 1787198518,
+  "LicenseTermsVersion": 2,
+  "SettingsVersion": 43,
+  "UseContainerdSnapshotter": true
+}
+
+=== 2026-12-27T21:47:00+08:00 restart Docker Desktop ===
+✓ Starting Docker Desktop
+restart_exit=0
+docker_info_ok_after_2s 2026-12-27T21:47:30+08:00
+=== status ===
+Name                Value
+SessionID           9f6a1ae3-d242-46d4-af42-73b6df0440aa
+Status              running
+=== settings after restart ===
+{
+  "AutoStart": false,
+  "CustomWslDistroDir": "F:\\Docker\\DockerDesktopWSL",
+  "DisplayedOnboarding": true,
+  "EnableDockerAI": true,
+  "EnableInference": false,
+  "LastContainerdSnapshotterEnable": 1787198518,
+  "LicenseTermsVersion": 2,
+  "SettingsVersion": 43,
+  "UseContainerdSnapshotter": true
+}
+

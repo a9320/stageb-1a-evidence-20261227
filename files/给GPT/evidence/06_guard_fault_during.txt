@@ -1,0 +1,9 @@
+{
+    "ts":  "2026-12-27T21:49:27.7613447+08:00",
+    "group_count":  1,
+    "group_names":  [
+                        "bench-pilot-1a-dummy-block"
+                    ],
+    "total":  662,
+    "hash":  "6d1634a605ba8f82f342c46c11593a7f6ac8423e003ab6be982f5f60c3709a25"
+}

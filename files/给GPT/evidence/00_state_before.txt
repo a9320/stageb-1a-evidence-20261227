@@ -1,0 +1,9 @@
+﻿timestamp=2026-12-27T21:47:40.3440367+08:00
+--- firewall profiles ---
+Name    Enabled DefaultInboundAction DefaultOutboundAction
+----    ------- -------------------- ---------------------
+Domain     True        NotConfigured         NotConfigured
+Private   False        NotConfigured         NotConfigured
+Public    False        NotConfigured         NotConfigured
+rules_count=661 rules_hash=6c7568966b044c752f5bf031e2679eaa09417602b2afee9f8a6343a743f0556e
+related_process_count=26

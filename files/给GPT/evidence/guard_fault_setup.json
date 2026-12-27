@@ -1,0 +1,13 @@
+﻿{
+    "timestamp":  "2026-12-27T21:49:12.4010764+08:00",
+    "trigger_at":  "2026-12-27T21:50:42.4010764+08:00",
+    "task_name":  "BenchPilot-1a-Guard-FaultTest-20261227",
+    "dummy_rule_id":  "{72ec8f31-0723-4ed0-861a-810d08ee2778}",
+    "dummy_rule_display":  "bench-pilot-1a-dummy-block",
+    "curl":  "D:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\evidence-stageb\\1a\\tools\\curl-1a.exe",
+    "curl_sha256":  "c1d74ce1185a4466c7da3bc0727f29f103e8c27b99df219720f58599bad33376",
+    "main_pid":  6604,
+    "pre_total":  661,
+    "pre_hash":  "6c7568966b044c752f5bf031e2679eaa09417602b2afee9f8a6343a743f0556e",
+    "pre_group_count":  0
+}

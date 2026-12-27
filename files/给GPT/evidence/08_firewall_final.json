@@ -1,0 +1,28 @@
+{
+  "ts": "2026-12-27T21:53:53.2528564+08:00",
+  "rules_count": 661,
+  "rules_hash": "6c7568966b044c752f5bf031e2679eaa09417602b2afee9f8a6343a743f0556e",
+  "group_count": 0,
+  "profiles": [
+    {
+      "Name": "Domain",
+      "Enabled": 1,
+      "DefaultInboundAction": 0,
+      "DefaultOutboundAction": 0
+    },
+    {
+      "Name": "Private",
+      "Enabled": 0,
+      "DefaultInboundAction": 0,
+      "DefaultOutboundAction": 0
+    },
+    {
+      "Name": "Public",
+      "Enabled": 0,
+      "DefaultInboundAction": 0,
+      "DefaultOutboundAction": 0
+    }
+  ],
+  "bench_tasks": [],
+  "bench_rules": []
+}

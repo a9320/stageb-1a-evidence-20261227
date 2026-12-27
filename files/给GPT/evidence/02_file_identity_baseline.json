@@ -1,0 +1,402 @@
+{
+  "captured_at": "2026-12-27T21:46:48.351009+08:00",
+  "files": [
+    {
+      "path": "F:/Docker/DockerDesktopWSL/disk/docker_data.vhdx",
+      "size": 17665359872,
+      "mtime": "2026-12-27T21:39:30.608641",
+      "ctime": "2026-08-20T12:02:00.593009",
+      "allocation_size": 17665359872,
+      "end_of_file": 17665359872,
+      "links": 1,
+      "directory": false,
+      "volume_serial": "0x048ad9bf8ad9ad84",
+      "file_id": "ed040000000037000000000000000000",
+      "compressed_size": 17665359872
+    },
+    {
+      "path": "F:/Docker/DockerDesktopWSL/main/ext4.vhdx",
+      "size": 125829120,
+      "mtime": "2026-12-27T20:13:32.374866",
+      "ctime": "2026-08-24T20:38:59.540351",
+      "allocation_size": 125829120,
+      "end_of_file": 125829120,
+      "links": 1,
+      "directory": false,
+      "volume_serial": "0x048ad9bf8ad9ad84",
+      "file_id": "63050000000029000000000000000000",
+      "compressed_size": 125829120
+    }
+  ],
+  "dirs": [
+    {
+      "root": "C:/Users/Lenovo/AppData/Local/Docker",
+      "exists": true,
+      "files": [
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\backend.lock",
+          "size": 0,
+          "mtime": "2026-08-20T12:01:42.402115"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\install-log.txt",
+          "size": 957,
+          "mtime": "2026-08-20T12:00:07.629482"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\volume-backup-schedule.json",
+          "size": 3,
+          "mtime": "2026-08-20T12:01:58.564114"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\Docker Desktop Installer.exe.log",
+          "size": 1493,
+          "mtime": "2026-08-20T12:00:48.650592"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\Docker Desktop.exe.log",
+          "size": 7200,
+          "mtime": "2026-12-27T20:05:02.115111"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\Docker Desktop.exe.stderr.log",
+          "size": 6938,
+          "mtime": "2026-12-27T20:05:06.346046"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\Docker Desktop.exe.stdout.log",
+          "size": 4654,
+          "mtime": "2026-12-27T20:05:05.462973"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.backend.exe.log",
+          "size": 140954,
+          "mtime": "2026-12-27T21:46:40.091241"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.backend.exe.log.20260820-175901.958",
+          "size": 1048422,
+          "mtime": "2026-08-20T18:47:23.574462"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.backend.exe.log.20260821-123718.467",
+          "size": 1048388,
+          "mtime": "2026-08-21T13:56:10.312411"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.backend.exe.log.20260822-180208.065",
+          "size": 1048388,
+          "mtime": "2026-08-22T18:01:58.068897"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.backend.exe.log.20260823-204821.843",
+          "size": 1048381,
+          "mtime": "2026-08-24T01:52:10.550113"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.backend.exe.log.20260824-145156.247",
+          "size": 1048549,
+          "mtime": "2026-08-24T19:21:51.808993"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.backend.exe.log.20260825-104715.904",
+          "size": 1048442,
+          "mtime": "2026-08-25T14:12:13.288621"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.backend.exe.log.20260825-214938.074",
+          "size": 1048509,
+          "mtime": "2026-08-25T22:38:51.119572"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.backend.exe.log.20260826-132309.048",
+          "size": 1048398,
+          "mtime": "2026-08-26T15:23:48.937244"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.backend.exe.log.20261227-200506.348",
+          "size": 1048426,
+          "mtime": "2026-12-27T20:05:06.348718"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\com.docker.build.log",
+          "size": 61956,
+          "mtime": "2026-12-27T21:35:15.871601"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\docker-desktop.exe.log",
+          "size": 24619,
+          "mtime": "2026-12-27T21:46:39.058169"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\docker-sandbox.log",
+          "size": 6166,
+          "mtime": "2026-12-27T20:05:05.054269"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-2026-12-27.log",
+          "size": 41958,
+          "mtime": "2026-12-27T20:15:14.015610"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-audit-log.json",
+          "size": 1685,
+          "mtime": "2026-12-27T18:15:48.186331"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-errd-2026-08-20.log",
+          "size": 901,
+          "mtime": "2026-08-20T12:26:59.860080"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-errd-2026-08-24.log",
+          "size": 411,
+          "mtime": "2026-08-24T20:55:46.676918"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-errd-audit-log.json",
+          "size": 517,
+          "mtime": "2026-08-24T20:55:46.354198"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-ui-console-2026-08-24.log",
+          "size": 0,
+          "mtime": "2026-08-24T13:36:53.119875"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-ui-console-2026-08-25.log",
+          "size": 0,
+          "mtime": "2026-08-25T10:47:11.908879"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-ui-console-2026-08-26.log",
+          "size": 0,
+          "mtime": "2026-08-26T11:20:32.550315"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-ui-console-2026-12-05.log",
+          "size": 0,
+          "mtime": "2026-12-05T12:19:47.696608"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-ui-console-2026-12-27.log",
+          "size": 0,
+          "mtime": "2026-12-27T18:15:49.318056"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\electron-ui-console-audit-log.json",
+          "size": 1075,
+          "mtime": "2026-12-27T18:15:48.846689"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\httpproxy.log",
+          "size": 642585,
+          "mtime": "2026-12-27T20:11:05.192013"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\httpproxy.log.20260825-104716.592",
+          "size": 1048573,
+          "mtime": "2026-08-25T10:47:16.592187"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\inference.log",
+          "size": 9845,
+          "mtime": "2026-12-27T20:38:38.127245"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\monitor.log",
+          "size": 705845,
+          "mtime": "2026-12-27T21:46:40.847304"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\monitor.log.20260826-140120.646",
+          "size": 1048419,
+          "mtime": "2026-08-26T14:01:20.646145"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\monitor.log.20260826-141211.126",
+          "size": 1048489,
+          "mtime": "2026-08-26T14:12:11.126408"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\monitor.log.20260826-142251.732",
+          "size": 1048452,
+          "mtime": "2026-08-26T14:22:51.722357"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\monitor.log.20260826-143342.125",
+          "size": 1048565,
+          "mtime": "2026-08-26T14:33:42.124018"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\monitor.log.20260826-144426.648",
+          "size": 1048464,
+          "mtime": "2026-08-26T14:44:26.648563"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\monitor.log.20260826-145524.827",
+          "size": 1048339,
+          "mtime": "2026-08-26T14:55:24.822391"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\monitor.log.20260826-150626.451",
+          "size": 1048574,
+          "mtime": "2026-08-26T15:06:26.451789"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\monitor.log.20260826-151727.561",
+          "size": 1048533,
+          "mtime": "2026-08-26T15:17:27.560745"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\host\\monitor.log.20261227-183628.651",
+          "size": 1048435,
+          "mtime": "2026-12-27T18:36:28.651407"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\vm\\init.log",
+          "size": 189081,
+          "mtime": "2026-12-27T21:46:40.847304"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\vm\\init.log.20260826-133959.745",
+          "size": 1048531,
+          "mtime": "2026-08-26T13:39:59.745381"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\vm\\init.log.20260826-135330.244",
+          "size": 1048420,
+          "mtime": "2026-08-26T13:53:30.244391"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\vm\\init.log.20260826-140651.741",
+          "size": 1048498,
+          "mtime": "2026-08-26T14:06:51.740855"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\vm\\init.log.20260826-142023.352",
+          "size": 1048403,
+          "mtime": "2026-08-26T14:20:23.352578"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\vm\\init.log.20260826-143352.184",
+          "size": 1048424,
+          "mtime": "2026-08-26T14:33:52.174172"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\vm\\init.log.20260826-144722.445",
+          "size": 1048350,
+          "mtime": "2026-08-26T14:47:22.444529"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\vm\\init.log.20260826-150118.247",
+          "size": 1048506,
+          "mtime": "2026-08-26T15:01:18.237487"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\vm\\init.log.20260826-151511.344",
+          "size": 1048370,
+          "mtime": "2026-08-26T15:15:11.344254"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\log\\vm\\init.log.20261227-202815.894",
+          "size": 1048515,
+          "mtime": "2026-12-27T20:28:15.893247"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\run\\dockerInference",
+          "size": 0,
+          "mtime": "2026-12-27T20:05:04.351641"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\run\\userAnalyticsOtlpHttp.sock",
+          "size": 0,
+          "mtime": "2026-12-27T20:05:15.687306"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\tasks\\25884.json",
+          "size": 92,
+          "mtime": "2026-12-27T20:05:04.396610"
+        },
+        {
+          "path": "C:/Users/Lenovo/AppData/Local/Docker\\tasks\\3128.json",
+          "size": 83,
+          "mtime": "2026-12-27T20:05:04.456442"
+        }
+      ]
+    },
+    {
+      "root": "E:/bench-pilot-20261227",
+      "exists": true,
+      "files": [
+        {
+          "path": "E:/bench-pilot-20261227\\evidence\\01_setup_log.txt",
+          "size": 713,
+          "mtime": "2026-12-27T18:08:08.029286"
+        },
+        {
+          "path": "E:/bench-pilot-20261227\\evidence\\02_program_rules_test_log.txt",
+          "size": 1235,
+          "mtime": "2026-12-27T18:08:45.373218"
+        },
+        {
+          "path": "E:/bench-pilot-20261227\\evidence\\03_allow_rule_test_log.txt",
+          "size": 143,
+          "mtime": "2026-12-27T18:09:08.547483"
+        },
+        {
+          "path": "E:/bench-pilot-20261227\\evidence\\04_cleanup_restore_log.txt",
+          "size": 1268,
+          "mtime": "2026-12-27T18:10:11.666033"
+        },
+        {
+          "path": "E:/bench-pilot-20261227\\evidence\\dns_before.json",
+          "size": 276,
+          "mtime": "2026-12-27T18:06:54.462660"
+        },
+        {
+          "path": "E:/bench-pilot-20261227\\evidence\\firewall_profiles_after.json",
+          "size": 432,
+          "mtime": "2026-12-27T18:10:10.807753"
+        },
+        {
+          "path": "E:/bench-pilot-20261227\\evidence\\firewall_profiles_before.json",
+          "size": 432,
+          "mtime": "2026-12-27T18:06:55.342743"
+        },
+        {
+          "path": "E:/bench-pilot-20261227\\evidence\\firewall_rules_before.json",
+          "size": 156893,
+          "mtime": "2026-12-27T18:06:56.676634"
+        },
+        {
+          "path": "E:/bench-pilot-20261227\\evidence\\preflight.txt",
+          "size": 576,
+          "mtime": "2026-12-27T18:06:57.658015"
+        },
+        {
+          "path": "E:/bench-pilot-20261227\\tools\\curl.exe",
+          "size": 844104,
+          "mtime": "2026-12-10T22:37:46.265476"
+        }
+      ]
+    }
+  ],
+  "drives": {
+    "C:\\": {
+      "total": 219782574080,
+      "used": 151307231232,
+      "free": 68475342848
+    },
+    "E:\\": {
+      "total": 251658235904,
+      "used": 121826205696,
+      "free": 129832030208
+    },
+    "F:\\": {
+      "total": 298721472512,
+      "used": 169483862016,
+      "free": 129237610496
+    }
+  }
+}

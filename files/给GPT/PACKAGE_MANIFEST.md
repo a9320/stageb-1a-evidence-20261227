@@ -6,7 +6,7 @@
 
 | 文件 | SHA-256 | 字节数 |
 |---|---|---|
-| `00-说明与提问.md` | `3ef2b1121fc6e1798ba3775babb81ffcc015c5b5676c3da8e70f33c0278833be` | 5855 |
+| `00-说明与提问.md` | `7bfd94b3ff6fd77e6b061ceb89bdc075ae89c56683b306d343a389bcd8f8cbb4` | 5918 |
 | `01-外部Docker试跑-阶段B-1a前置准备报告-20261227.md` | `49a972a898ef5474eaa131fdb1d981a9796df53fa1e9f1c5604c584e4a01c875` | 10768 |
 | `02-外部Docker试跑-阶段B-1a复核口径与开放阻断项-20261227.md` | `88e729c3fcd71c5569cac0981660b6254d4a1a6d44028b1f9997eea1ca51e270` | 4618 |
 | `03-外部Docker试跑-阶段B-restore-guard-hash修复设计-草案-20261227.md` | `2ef6a61de0cb86d51d41bde7543fca52ce20606c0f912c6e83f59ddea10df9f0` | 6636 |

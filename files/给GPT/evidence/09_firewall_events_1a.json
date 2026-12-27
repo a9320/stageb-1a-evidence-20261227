@@ -1,0 +1,12 @@
+﻿[
+    {
+        "TimeCreated":  "\/Date(1798379352351)\/",
+        "Id":  2097,
+        "Message":  "已将规则添加到 Windows Defender 防火墙异常列表。\r\n\r\n已添加规则:\r\n\t规则 ID:\t{72ec8f31-0723-4ed0-861a-810d08ee2778}\r\n\t规则名称:\tbench-pilot-1a-dummy-block\r\n\t源:\t本地\r\n\t活动:\t是\r\n\t方向:\t出站\r\n\t配置文件:\t专用，域，公用\r\n\t操作:\t阻止\r\n\t应用程序路径:\tD:\\desk-top\\NVIDIA DGX Spark黑客松\\ic27-tmp\\g1a-20261227\\evidence-stageb\\1a\\tools\\curl-1a.exe\r\n\t服务名称:\t\r\n\t协议:\t任何\r\n\t安全选项:\t无\r\n\t边缘遍历:\t无\r\n\t修改用户:\tS-1-5-21-1412413870-2326339522-2936311791-1001\r\n\t修改应用程序:\tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\tPolicyAppId:\t\r\n\t错误代码:\t0"
+    },
+    {
+        "TimeCreated":  "\/Date(1798379450252)\/",
+        "Id":  2052,
+        "Message":  "已在Windows Defender 防火墙异常列表中删除规则。\r\n\r\n删除的规则： \r\n\t规则 ID： \t{72ec8f31-0723-4ed0-861a-810d08ee2778}\r\n\t规则名称： \tbench-pilot-1a-dummy-block\r\n\t修改用户： \tS-1-5-18\r\n\t修改应用程序： \tC:\\Windows\\System32\\wbem\\WmiPrvSE.exe\r\n\t错误代码： \t0"
+    }
+]
